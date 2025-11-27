@@ -1,0 +1,73 @@
+1.Install GSAman
+
+2.Load GSAman Track
+
+3.Drag and drop the mouse to adjust the boundaries of the Exon
+PressCTRLand Drag by the mouse
+
+4.Quickly jump to nearby gene location（Alt+J）
+
+5.Directly copy the CDS/mRNA sequence
+
+6.Real-time automatic detection of variable cleavage sites basing on sequence
+
+7.Conveniently display extensive annotation information
+
+8.Time machine/Recall operation（Alt+Z）
+
+9.Switching the coloring of different  direction of the strand 
+
+10.Invoking Augustus to predict gene structure
+
+11.Gene structure prediction using Softberry
+
+12.Reconstructing gene structure using BLAT based on input sequences
+
+13.Add a new transcript/gene（Alt+N）
+
+14.Copy a transcript（Alt+C）
+
+15.Rename a Transcript（Alt+R）
+
+16.Divide a transcript into two
+
+17.Merge several transcripts into one
+
+18.Delete a transcript（Delete）
+
+19.Swtitch the strand of a transcript
+
+20.Edit/Label annotation of a transcript（Alt+E）
+
+21.Slice an Eon into two
+
+22.Add an Exon（Alt+X）
+
+23.Delete an Exon（Alt+D）
+
+24.Predict CDS（Alt+P）
+
+25.Local de novo assembly basing on reads
+
+26.Switch Alignment Panel (Alt+Q)
+Many users typically utilize laptops for curating gene structure annotation, which often have limited screen space to display all tracks on a single page. To address this issue, I have incorporated a new feature that allows users to conveniently roll up the alignment track by using a keyboard shortcut (Alt+Q). By implementing this feature, users can easily visualize the alignment track one by one, thereby enhancing their ability to curate gene structure annotation effectively and efficiently.
+
+27.Automatic detection of variable splicing sites basing on Alignment Tracks
+By right-clicking the mouse and selecting "Auto Splicing Site Coverage Check" (automatically enabled by default), each variable splicing site will be detected, and a "star" prompt will be given on variable splicing sites that lack sequencing data support. This feature can be useful for structural annotation or reliable determination of variable splicing boundaries.
+
+
+28.Fixed-point Scaling 
+Compared to IGV, GSAman optimization supports fixed-point scaling. Users can perform fixed-point scaling through the following three methods:
+1. Hold down the left and right mouse buttons while scrolling the mouse wheel.
+2. Hold down the ctrl key on the keyboard while scrolling the mouse wheel.
+3. Hold down the alt key on the keyboard while scrolling the mouse wheel.
+
+29.Export Log
+In the original version of IGV, the running information is stored in the igv.log file under the user directory, which is not convenient for communication. GSAman supports exporting log information files, which can be used to quickly locate error positions or operation records, facilitating collaborative discussions and problem-solving among users.
+
+28.Other Functions
+There are also rich features, but detailed display is not provided here.
+Define CDS boundaries directly
+Clean up existing CDS annotations
+Support Local BLAT
+Specify a particular Read Alignment result as the gene result (suitable for iso-seq or nanopore).
