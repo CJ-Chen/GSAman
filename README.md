@@ -1,3 +1,5 @@
+# Rice(MH63) Genome and Annotation
+[Click to Download](https://github.com/CJ-Chen/GSAman/releases/download/0.9.65/MH63.zip)
 # GSAman（Gene Structure Annotation Manipulator）
 ![020 鼠标拖拽调整外显子边界 (1)](https://github.com/user-attachments/assets/eb01a6d6-d983-4e9b-8f93-9ffb31dfe734)
 ## GSAman Cookbook / 用户手册
