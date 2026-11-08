@@ -1,3 +1,7 @@
+# How to Cite GSAman
+If you use GSAman in your research, please consider citing one or both of the following articles, as appropriate:
+1. Chen, Chengjie, Ya Wu, Kangning Feng, Hongsen Liu, Yi Liao, Zaohai Zeng, Fengqi Wu et al. "GSAman: A gene-structure annotation manual curator for functional genomics research." The Innovation (2026).
+2. Chen, Chengjie, Ling-Ling Chen, and Rui Xia. "High-quality gene structure annotation: The last mile of reference genomes." The Innovation 7, no. 10 (2026).
 # Rice(MH63) Genome and Annotation
 [Click to Download](https://github.com/CJ-Chen/GSAman/releases/download/0.9.65/MH63.zip)
 # GSAman（Gene Structure Annotation Manipulator）
